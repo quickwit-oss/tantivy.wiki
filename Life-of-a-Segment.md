@@ -51,5 +51,5 @@ A living segment can be in the following state.
 - CommittedInMerge
 
 ---
-[^1] Synchronisation with an external process (for instance when indexing logs) can be made by adding a payload to the `.commit()` or `conversely by bookeeping the notion of opstamp. 
+[^1] Synchronisation with an external process (for instance when indexing logs) can be made by adding a payload to the `.commit()` or conversely by bookeeping the notion of opstamp. 
 [^2] They are not guaranteed to exists. For instance, a failure right after an update of the `managed.json` file can leave the index in state where a managed file has been deleted or has never been created. This is not a problem. We want to guard ourselves from the reciprocal : An file that has been created by tantivy and still exists on the filesystem should always be listed in the managed.json file. 
