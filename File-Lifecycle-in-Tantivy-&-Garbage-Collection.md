@@ -1,11 +1,13 @@
-The managed.json lists files that belong to tantivy.
-A file created by tantivy and existing on the filesystem IS listed on managed.json.
-(the reciprocal is not true)
+The managed.json lists **files** that belong to tantivy.
+
+**A file created by tantivy and existing on the filesystem IS listed on managed.json.**
+**(the reciprocal is not true)**
+
 So before creating  a new file we add the file to managed.json
 After deleting a file from the FS we delete the file from managed.json
 This logic is enforced by the ManagedDirectory.
 
-The meta.json lists segments that are part of a tantivy index.
+The meta.json lists **segments** that are part of a tantivy index.
 Updating meta.json is the atomic operation that marks a segment to be ready for search.
 
 All SegmentMeta instances alive in memory are registered in a segment meta inventory.
